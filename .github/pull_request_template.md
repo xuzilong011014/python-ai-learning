@@ -18,7 +18,7 @@
 
 ## Related Issue
 
-<!-- Link the related issue, e.g. Closes #2. -->
+<!-- Link the related issue, e.g. Closes #<issue-number>. -->
 
 ## Reviewer Notes
 
